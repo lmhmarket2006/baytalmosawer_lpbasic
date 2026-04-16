@@ -39,7 +39,7 @@ export default function WhyDifferent() {
           className="text-center mb-12 md:mb-16"
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold">
-            <span className="gradient-text">إيش يفرّق</span>
+            <span className="gradient-text">إيه اللي بيميز</span>
             <span className="text-white"> هالورشة؟</span>
           </h2>
         </motion.div>

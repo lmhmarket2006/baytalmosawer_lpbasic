@@ -38,7 +38,7 @@ export default function PainPointsSection() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-12 md:mb-16">
-            <span className="gradient-text">هل تحس بهالك؟</span>
+            <span className="gradient-text">هل تواجه هذه المشاكل؟</span>
           </h2>
         </motion.div>
 
